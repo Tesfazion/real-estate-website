@@ -1,0 +1,6 @@
+{
+  "nav": {"properties":"Properties","destinations":"Destinations","services":"Services","about":"About","contact":"Contact","advisor":"Speak to an advisor"},
+  "hero": {"eyebrow":"Exceptional homes across the world","title":"Find your place in the world.","subtitle":"Distinctive homes. Thoughtful guidance.","search":"Where would you like to live?","button":"Explore homes"},
+  "filters": {"buy":"Buy","rent":"Rent","type":"Property type","price":"Price range","search":"Search"},
+  "footer": {"description":"Considered real estate for a life well lived.","explore":"Explore","contact":"Get in touch"}
+}

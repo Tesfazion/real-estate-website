@@ -1,0 +1,68 @@
+[
+  {
+    "id": "AG-1",
+    "name": "Olivia Bennett",
+    "role": "Senior Property Advisor",
+    "phone": "+971 50 123 4567",
+    "email": "olivia@meridianestates.com",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=85",
+    "markets": [
+      "Dubai",
+      "London"
+    ]
+  },
+  {
+    "id": "AG-2",
+    "name": "James Wilson",
+    "role": "Director, Global Sales",
+    "phone": "+44 20 7946 0123",
+    "email": "james@meridianestates.com",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85",
+    "markets": [
+      "London",
+      "Paris"
+    ]
+  },
+  {
+    "id": "AG-3",
+    "name": "Amara Okafor",
+    "role": "Luxury Homes Specialist",
+    "phone": "+1 212 555 0188",
+    "email": "amara@meridianestates.com",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=85",
+    "markets": [
+      "New York",
+      "Miami"
+    ]
+  },
+  {
+    "id": "AG-4",
+    "name": "Lucas Moreau",
+    "role": "International Buyer Advisor",
+    "phone": "+33 6 12 34 56 78",
+    "email": "lucas@meridianestates.com",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=85",
+    "markets": [
+      "Paris",
+      "Lisbon"
+    ]
+  },
+  {
+    "id": "AG-5",
+    "name": "Sofia Chen",
+    "role": "Principal, Asia Pacific",
+    "phone": "+65 6123 4567",
+    "email": "sofia@meridianestates.com",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=85",
+    "markets": ["Singapore","Tokyo"]
+  },
+  {
+    "id": "AG-6",
+    "name": "Noah Parker",
+    "role": "Private Client Advisor",
+    "phone": "+61 400 123 456",
+    "email": "noah@meridianestates.com",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85",
+    "markets": ["Sydney","Miami"]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Buying a home",
+    "icon": "KeyRound",
+    "description": "Expert representation, thoughtful shortlists and seamless support from first viewing to keys."
+  },
+  {
+    "title": "Selling with confidence",
+    "icon": "TrendingUp",
+    "description": "A tailored marketing strategy, international reach and guidance through every negotiation."
+  },
+  {
+    "title": "Property management",
+    "icon": "Building2",
+    "description": "Discreet, dependable care for your property, residents and investment."
+  },
+  {
+    "title": "Global relocation",
+    "icon": "Globe2",
+    "description": "Local insight and a trusted network to make your move feel effortless."
+  },
+  {
+    "title": "Investment advisory",
+    "icon": "ChartNoAxesCombined",
+    "description": "Clear market intelligence and strategic guidance for your next opportunity."
+  },
+  {
+    "title": "Private client services",
+    "icon": "Gem",
+    "description": "A dedicated advisor and considered access to exceptional off-market homes."
+  }
+]

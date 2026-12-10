@@ -1,0 +1,962 @@
+[
+  {
+    "id": "MG-1001",
+    "title": "Villa in a private enclave",
+    "type": "Villa",
+    "status": "For Rent",
+    "price": 2850000,
+    "currency": "AED",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 145,
+    "location": {
+      "city": "Dubai",
+      "neighborhood": "Palm Jumeirah",
+      "country": "United Arab Emirates",
+      "lat": 25.1124,
+      "lng": 55.139
+    },
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": true,
+    "description": "A beautifully considered villa offering generous proportions, thoughtful finishes and an exceptional address in Palm Jumeirah, Dubai. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-1",
+    "slug": "villa-in-a-private-enclave-dubai",
+    "basePriceUsd": 776567,
+    "createdAt": "2026-01-01",
+    "yearBuilt": 2021,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1002",
+    "title": "Contemporary Penthouse in Downtown Dubai",
+    "type": "Penthouse",
+    "status": "For Sale",
+    "price": 4200000,
+    "currency": "AED",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 176,
+    "location": {
+      "city": "Dubai",
+      "neighborhood": "Downtown Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.199199999999998,
+      "lng": 55.2764
+    },
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": true,
+    "description": "A beautifully considered penthouse offering generous proportions, thoughtful finishes and an exceptional address in Downtown Dubai, Dubai. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-2",
+    "slug": "contemporary-penthouse-in-downtown-dubai-dubai",
+    "basePriceUsd": 1144414,
+    "createdAt": "2026-02-02",
+    "yearBuilt": 2020,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1003",
+    "title": "Exceptional Apartment",
+    "type": "Apartment",
+    "status": "For Sale",
+    "price": 1850000,
+    "currency": "GBP",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 207,
+    "location": {
+      "city": "London",
+      "neighborhood": "Mayfair",
+      "country": "United Kingdom",
+      "lat": 51.5145,
+      "lng": -0.143
+    },
+    "image": "https://images.pexels.com/photos/33685860/pexels-photo-33685860.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/33685860/pexels-photo-33685860.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": true,
+    "description": "A beautifully considered apartment offering generous proportions, thoughtful finishes and an exceptional address in Mayfair, London. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-3",
+    "slug": "exceptional-apartment-london",
+    "basePriceUsd": 2341772,
+    "createdAt": "2026-03-03",
+    "yearBuilt": 2019,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1004",
+    "title": "Residence with panoramic views",
+    "type": "Residence",
+    "status": "For Rent",
+    "price": 7800000,
+    "currency": "USD",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 238,
+    "location": {
+      "city": "New York",
+      "neighborhood": "Manhattan",
+      "country": "United States",
+      "lat": 40.7831,
+      "lng": -73.9712
+    },
+    "image": "https://images.pexels.com/photos/35189707/pexels-photo-35189707.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/35189707/pexels-photo-35189707.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": true,
+    "description": "A beautifully considered residence offering generous proportions, thoughtful finishes and an exceptional address in Manhattan, New York. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-4",
+    "slug": "residence-with-panoramic-views-new-york",
+    "basePriceUsd": 7800000,
+    "createdAt": "2026-04-04",
+    "yearBuilt": 2018,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1005",
+    "title": "Contemporary Villa in Le Marais",
+    "type": "Villa",
+    "status": "For Sale",
+    "price": 3250000,
+    "currency": "EUR",
+    "bedrooms": 6,
+    "bathrooms": 2,
+    "area": 269,
+    "location": {
+      "city": "Paris",
+      "neighborhood": "Le Marais",
+      "country": "France",
+      "lat": 48.8586,
+      "lng": 2.3541999999999996
+    },
+    "image": "https://images.pexels.com/photos/33685863/pexels-photo-33685863.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/33685863/pexels-photo-33685863.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": true,
+    "description": "A beautifully considered villa offering generous proportions, thoughtful finishes and an exceptional address in Le Marais, Paris. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-5",
+    "slug": "contemporary-villa-in-le-marais-paris",
+    "basePriceUsd": 3532609,
+    "createdAt": "2026-05-05",
+    "yearBuilt": 2017,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1006",
+    "title": "Exceptional Penthouse",
+    "type": "Penthouse",
+    "status": "For Sale",
+    "price": 320000,
+    "currency": "USD",
+    "bedrooms": 2,
+    "bathrooms": 3,
+    "area": 300,
+    "location": {
+      "city": "Addis Ababa",
+      "neighborhood": "Bole",
+      "country": "Ethiopia",
+      "lat": 8.9911,
+      "lng": 38.7876
+    },
+    "image": "https://images.pexels.com/photos/38310837/pexels-photo-38310837.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/38310837/pexels-photo-38310837.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": true,
+    "description": "A beautifully considered penthouse offering generous proportions, thoughtful finishes and an exceptional address in Bole, Addis Ababa. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-6",
+    "slug": "exceptional-penthouse-addis-ababa",
+    "basePriceUsd": 320000,
+    "createdAt": "2026-06-06",
+    "yearBuilt": 2021,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1007",
+    "title": "Apartment in a private enclave",
+    "type": "Apartment",
+    "status": "For Rent",
+    "price": 950000,
+    "currency": "USD",
+    "bedrooms": 3,
+    "bathrooms": 4,
+    "area": 331,
+    "location": {
+      "city": "Istanbul",
+      "neighborhood": "Nişantaşı",
+      "country": "Turkey",
+      "lat": 41.051,
+      "lng": 28.994
+    },
+    "image": "https://images.pexels.com/photos/41389841/pexels-photo-41389841.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/41389841/pexels-photo-41389841.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered apartment offering generous proportions, thoughtful finishes and an exceptional address in Nişantaşı, Istanbul. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-1",
+    "slug": "apartment-in-a-private-enclave-istanbul",
+    "basePriceUsd": 950000,
+    "createdAt": "2026-07-07",
+    "yearBuilt": 2020,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1008",
+    "title": "Contemporary Residence in Alfama",
+    "type": "Residence",
+    "status": "For Sale",
+    "price": 1400000,
+    "currency": "EUR",
+    "bedrooms": 4,
+    "bathrooms": 5,
+    "area": 362,
+    "location": {
+      "city": "Lisbon",
+      "neighborhood": "Alfama",
+      "country": "Portugal",
+      "lat": 38.713,
+      "lng": -9.128
+    },
+    "image": "https://images.pexels.com/photos/37930117/pexels-photo-37930117.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/37930117/pexels-photo-37930117.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered residence offering generous proportions, thoughtful finishes and an exceptional address in Alfama, Lisbon. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-2",
+    "slug": "contemporary-residence-in-alfama-lisbon",
+    "basePriceUsd": 1521739,
+    "createdAt": "2026-08-08",
+    "yearBuilt": 2019,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1009",
+    "title": "Exceptional Villa",
+    "type": "Villa",
+    "status": "For Sale",
+    "price": 450000,
+    "currency": "USD",
+    "bedrooms": 5,
+    "bathrooms": 2,
+    "area": 393,
+    "location": {
+      "city": "Nairobi",
+      "neighborhood": "Karen",
+      "country": "Kenya",
+      "lat": -1.3192,
+      "lng": 36.707
+    },
+    "image": "https://images.pexels.com/photos/12379606/pexels-photo-12379606.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/12379606/pexels-photo-12379606.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered villa offering generous proportions, thoughtful finishes and an exceptional address in Karen, Nairobi. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-3",
+    "slug": "exceptional-villa-nairobi",
+    "basePriceUsd": 450000,
+    "createdAt": "2026-09-09",
+    "yearBuilt": 2018,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1010",
+    "title": "Penthouse with panoramic views",
+    "type": "Penthouse",
+    "status": "For Rent",
+    "price": 680000,
+    "currency": "EUR",
+    "bedrooms": 6,
+    "bathrooms": 3,
+    "area": 424,
+    "location": {
+      "city": "Lisbon",
+      "neighborhood": "Príncipe Real",
+      "country": "Portugal",
+      "lat": 38.7169,
+      "lng": -9.1505
+    },
+    "image": "https://images.pexels.com/photos/39733041/pexels-photo-39733041.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "images": [
+      "https://images.pexels.com/photos/39733041/pexels-photo-39733041.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered penthouse offering generous proportions, thoughtful finishes and an exceptional address in Príncipe Real, Lisbon. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-4",
+    "slug": "penthouse-with-panoramic-views-lisbon",
+    "basePriceUsd": 739130,
+    "createdAt": "2026-10-10",
+    "yearBuilt": 2017,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1011",
+    "title": "Contemporary Apartment in Emirates Hills",
+    "type": "Apartment",
+    "status": "For Sale",
+    "price": 9200000,
+    "currency": "AED",
+    "bedrooms": 2,
+    "bathrooms": 4,
+    "area": 455,
+    "location": {
+      "city": "Dubai",
+      "neighborhood": "Emirates Hills",
+      "country": "United Arab Emirates",
+      "lat": 25.067,
+      "lng": 55.176
+    },
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered apartment offering generous proportions, thoughtful finishes and an exceptional address in Emirates Hills, Dubai. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-5",
+    "slug": "contemporary-apartment-in-emirates-hills-dubai",
+    "basePriceUsd": 2506812,
+    "createdAt": "2026-11-11",
+    "yearBuilt": 2021,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1012",
+    "title": "Exceptional Residence",
+    "type": "Residence",
+    "status": "For Sale",
+    "price": 3900000,
+    "currency": "GBP",
+    "bedrooms": 3,
+    "bathrooms": 5,
+    "area": 486,
+    "location": {
+      "city": "London",
+      "neighborhood": "Kensington",
+      "country": "United Kingdom",
+      "lat": 51.503,
+      "lng": -0.189
+    },
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered residence offering generous proportions, thoughtful finishes and an exceptional address in Kensington, London. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-6",
+    "slug": "exceptional-residence-london",
+    "basePriceUsd": 4936709,
+    "createdAt": "2026-12-12",
+    "yearBuilt": 2020,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1013",
+    "title": "Villa in a private enclave",
+    "type": "Villa",
+    "status": "For Rent",
+    "price": 3200000,
+    "currency": "AED",
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "area": 517,
+    "location": {
+      "city": "Dubai",
+      "neighborhood": "Palm Jumeirah",
+      "country": "United Arab Emirates",
+      "lat": 25.1124,
+      "lng": 55.139
+    },
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered villa offering generous proportions, thoughtful finishes and an exceptional address in Palm Jumeirah, Dubai. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-1",
+    "slug": "villa-in-a-private-enclave-dubai",
+    "basePriceUsd": 871935,
+    "createdAt": "2026-01-13",
+    "yearBuilt": 2019,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1014",
+    "title": "Contemporary Penthouse in Downtown Dubai",
+    "type": "Penthouse",
+    "status": "For Sale",
+    "price": 4550000,
+    "currency": "AED",
+    "bedrooms": 5,
+    "bathrooms": 3,
+    "area": 158,
+    "location": {
+      "city": "Dubai",
+      "neighborhood": "Downtown Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.199199999999998,
+      "lng": 55.2764
+    },
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered penthouse offering generous proportions, thoughtful finishes and an exceptional address in Downtown Dubai, Dubai. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-2",
+    "slug": "contemporary-penthouse-in-downtown-dubai-dubai",
+    "basePriceUsd": 1239782,
+    "createdAt": "2026-02-14",
+    "yearBuilt": 2018,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1015",
+    "title": "Exceptional Apartment",
+    "type": "Apartment",
+    "status": "For Sale",
+    "price": 2200000,
+    "currency": "GBP",
+    "bedrooms": 6,
+    "bathrooms": 4,
+    "area": 189,
+    "location": {
+      "city": "London",
+      "neighborhood": "Mayfair",
+      "country": "United Kingdom",
+      "lat": 51.5145,
+      "lng": -0.143
+    },
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered apartment offering generous proportions, thoughtful finishes and an exceptional address in Mayfair, London. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-3",
+    "slug": "exceptional-apartment-london",
+    "basePriceUsd": 2784810,
+    "createdAt": "2026-03-15",
+    "yearBuilt": 2017,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1016",
+    "title": "Residence with panoramic views",
+    "type": "Residence",
+    "status": "For Rent",
+    "price": 8150000,
+    "currency": "USD",
+    "bedrooms": 2,
+    "bathrooms": 5,
+    "area": 220,
+    "location": {
+      "city": "New York",
+      "neighborhood": "Manhattan",
+      "country": "United States",
+      "lat": 40.7831,
+      "lng": -73.9712
+    },
+    "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered residence offering generous proportions, thoughtful finishes and an exceptional address in Manhattan, New York. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-4",
+    "slug": "residence-with-panoramic-views-new-york",
+    "basePriceUsd": 8150000,
+    "createdAt": "2026-04-16",
+    "yearBuilt": 2021,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1017",
+    "title": "Contemporary Villa in Le Marais",
+    "type": "Villa",
+    "status": "For Sale",
+    "price": 3600000,
+    "currency": "EUR",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 251,
+    "location": {
+      "city": "Paris",
+      "neighborhood": "Le Marais",
+      "country": "France",
+      "lat": 48.8586,
+      "lng": 2.3541999999999996
+    },
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered villa offering generous proportions, thoughtful finishes and an exceptional address in Le Marais, Paris. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-5",
+    "slug": "contemporary-villa-in-le-marais-paris",
+    "basePriceUsd": 3913043,
+    "createdAt": "2026-05-17",
+    "yearBuilt": 2020,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1018",
+    "title": "Exceptional Penthouse",
+    "type": "Penthouse",
+    "status": "For Sale",
+    "price": 320000,
+    "currency": "USD",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 282,
+    "location": {
+      "city": "Addis Ababa",
+      "neighborhood": "Bole",
+      "country": "Ethiopia",
+      "lat": 8.9911,
+      "lng": 38.7876
+    },
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered penthouse offering generous proportions, thoughtful finishes and an exceptional address in Bole, Addis Ababa. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-6",
+    "slug": "exceptional-penthouse-addis-ababa",
+    "basePriceUsd": 320000,
+    "createdAt": "2026-06-18",
+    "yearBuilt": 2019,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1019",
+    "title": "Apartment in a private enclave",
+    "type": "Apartment",
+    "status": "For Rent",
+    "price": 950000,
+    "currency": "USD",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 313,
+    "location": {
+      "city": "Istanbul",
+      "neighborhood": "Nişantaşı",
+      "country": "Turkey",
+      "lat": 41.051,
+      "lng": 28.994
+    },
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered apartment offering generous proportions, thoughtful finishes and an exceptional address in Nişantaşı, Istanbul. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-1",
+    "slug": "apartment-in-a-private-enclave-istanbul",
+    "basePriceUsd": 950000,
+    "createdAt": "2026-07-19",
+    "yearBuilt": 2018,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1020",
+    "title": "Contemporary Residence in Alfama",
+    "type": "Residence",
+    "status": "For Sale",
+    "price": 1750000,
+    "currency": "EUR",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "area": 344,
+    "location": {
+      "city": "Lisbon",
+      "neighborhood": "Alfama",
+      "country": "Portugal",
+      "lat": 38.713,
+      "lng": -9.128
+    },
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered residence offering generous proportions, thoughtful finishes and an exceptional address in Alfama, Lisbon. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-2",
+    "slug": "contemporary-residence-in-alfama-lisbon",
+    "basePriceUsd": 1902174,
+    "createdAt": "2026-08-20",
+    "yearBuilt": 2017,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1021",
+    "title": "Exceptional Villa",
+    "type": "Villa",
+    "status": "For Sale",
+    "price": 450000,
+    "currency": "USD",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 375,
+    "location": {
+      "city": "Nairobi",
+      "neighborhood": "Karen",
+      "country": "Kenya",
+      "lat": -1.3192,
+      "lng": 36.707
+    },
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered villa offering generous proportions, thoughtful finishes and an exceptional address in Karen, Nairobi. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-3",
+    "slug": "exceptional-villa-nairobi",
+    "basePriceUsd": 450000,
+    "createdAt": "2026-09-21",
+    "yearBuilt": 2021,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1022",
+    "title": "Penthouse with panoramic views",
+    "type": "Penthouse",
+    "status": "For Rent",
+    "price": 680000,
+    "currency": "EUR",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 406,
+    "location": {
+      "city": "Lisbon",
+      "neighborhood": "Príncipe Real",
+      "country": "Portugal",
+      "lat": 38.7169,
+      "lng": -9.1505
+    },
+    "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered penthouse offering generous proportions, thoughtful finishes and an exceptional address in Príncipe Real, Lisbon. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-4",
+    "slug": "penthouse-with-panoramic-views-lisbon",
+    "basePriceUsd": 739130,
+    "createdAt": "2026-10-22",
+    "yearBuilt": 2020,
+    "parking": 2,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1023",
+    "title": "Contemporary Apartment in Emirates Hills",
+    "type": "Apartment",
+    "status": "For Sale",
+    "price": 9550000,
+    "currency": "AED",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 437,
+    "location": {
+      "city": "Dubai",
+      "neighborhood": "Emirates Hills",
+      "country": "United Arab Emirates",
+      "lat": 25.067,
+      "lng": 55.176
+    },
+    "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered apartment offering generous proportions, thoughtful finishes and an exceptional address in Emirates Hills, Dubai. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-5",
+    "slug": "contemporary-apartment-in-emirates-hills-dubai",
+    "basePriceUsd": 2602180,
+    "createdAt": "2026-11-23",
+    "yearBuilt": 2019,
+    "parking": 1,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  },
+  {
+    "id": "MG-1024",
+    "title": "Exceptional Residence",
+    "type": "Residence",
+    "status": "For Sale",
+    "price": 4250000,
+    "currency": "GBP",
+    "bedrooms": 5,
+    "bathrooms": 5,
+    "area": 468,
+    "location": {
+      "city": "London",
+      "neighborhood": "Kensington",
+      "country": "United Kingdom",
+      "lat": 51.503,
+      "lng": -0.189
+    },
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85"
+    ],
+    "featured": false,
+    "description": "A beautifully considered residence offering generous proportions, thoughtful finishes and an exceptional address in Kensington, London. Designed for elevated everyday living with refined indoor-outdoor spaces and effortless access to the city.",
+    "features": [
+      "Private terrace",
+      "Concierge service",
+      "Designer kitchen",
+      "Secure parking"
+    ],
+    "agentId": "AG-6",
+    "slug": "exceptional-residence-london",
+    "basePriceUsd": 5379747,
+    "createdAt": "2026-12-24",
+    "yearBuilt": 2018,
+    "parking": 0,
+    "verification": "mock-data-unverified",
+    "priceSource": "Concept estimate"
+  }
+]
