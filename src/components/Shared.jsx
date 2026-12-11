@@ -3,7 +3,6 @@ import { ArrowRight, ArrowUp, BedDouble, Building2, Heart, Menu, Scale, X } from
 import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useApp } from '../context/useApp'
-import properties from '../data/properties.json'
 import { formatPrice } from '../utils/format'
 import { api } from '../services/api'
 
@@ -27,8 +26,8 @@ export function Header() {
     <div className="nav-wrap">
       <Link to="/" className="brand" aria-label="Meridian Global Estates home"><span className="brand-mark">M</span><span>MERIDIAN<small>GLOBAL ESTATES</small></span></Link>
       <button className="mobile-menu" onClick={() => setOpen(!open)} aria-label="Toggle navigation">{open ? <X/> : <Menu/>}</button>
-      <nav className={open ? 'main-nav open' : 'main-nav'}>{links.map(([name, path], index) => <NavLink key={name} onClick={() => setOpen(false)} to={path}>{labels[index]}</NavLink>)}</nav>
-      <div className="nav-actions"><Link to="/favorites" className="icon-link" aria-label="Saved properties"><Heart size={18}/><span>{favorites.length}</span></Link><Link to="/compare" className="icon-link" aria-label="Compare properties"><Scale size={18}/><span>{compare.length}</span></Link>{user ? <button className="text-button" onClick={signOut}>Sign out</button> : <Link className="text-button" to="/sign-in">Sign in</Link>}<Link className="button button-dark nav-cta" to="/contact">{labels[5]} <ArrowRight size={15}/></Link></div>
+      <nav className={open ? 'main-nav open' : 'main-nav'}>{links.map(([name, path], index) => <NavLink key={name} onClick={() => setOpen(false)} to={path}>{labels[index]}</NavLink>)}<Link className="mobile-auth-link" onClick={() => setOpen(false)} to={user ? (user.role === 'admin' ? '/admin' : '/dashboard') : '/sign-in'}>{user ? 'Dashboard' : 'Sign in'}</Link></nav>
+      <div className="nav-actions"><Link to="/favorites" className="icon-link" aria-label="Saved properties"><Heart size={18}/><span>{favorites.length}</span></Link><Link to="/compare" className="icon-link" aria-label="Compare properties"><Scale size={18}/><span>{compare.length}</span></Link>{user ? <><Link className="text-button" to={user.role === 'admin' ? '/admin' : '/dashboard'}>Dashboard</Link><button className="text-button" onClick={signOut}>Sign out</button></> : <Link className="text-button" to="/sign-in">Sign in</Link>}<Link className="button button-dark nav-cta" to="/contact">{labels[5]} <ArrowRight size={15}/></Link></div>
     </div>
   </header>
 }
@@ -99,7 +98,7 @@ export function PropertyCard({ property }) {
   </motion.article>
 }
 
-export function PropertyGrid({ items = properties }) {
+export function PropertyGrid({ items = [] }) {
   if (!items.length) return <div className="empty-state"><Building2 size={32}/><h3>No homes found</h3><p>Try adjusting your filters to explore more of our collection.</p><Link className="button button-outline" to="/properties">Browse all properties</Link></div>
   return <div className="property-grid">{items.map(property => <PropertyCard key={property.id} property={property}/>)}</div>
 }

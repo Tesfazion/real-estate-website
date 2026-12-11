@@ -1,8 +1,7 @@
 import { useState, type SubmitEvent } from 'react'
-import { Account, ID } from 'appwrite'
 import { ArrowRight, Eye, EyeOff } from 'lucide-react'
-import { client } from '../lib/appwrite'
 import { AuthLayout } from '../components/AuthLayout'
+import { useApp } from '../context/useApp'
 
 export function SignUp() {
   const [name, setName] = useState('')
@@ -11,21 +10,15 @@ export function SignUp() {
   const [error, setError] = useState('')
   const [submitting, setSubmitting] = useState(false)
   const [showPassword, setShowPassword] = useState(false)
+  const { register } = useApp()
 
   async function handleSubmit(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault()
     setError('')
     setSubmitting(true)
     try {
-      const account = new Account(client)
-      await account.create({
-        userId: ID.unique(),
-        email,
-        password,
-        name: name.trim() || undefined,
-      })
-      await account.createEmailPasswordSession({ email, password })
-      window.location.href = '/'
+      await register({ name, email, password })
+      window.location.href = '/dashboard'
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Sign up failed')
     } finally {

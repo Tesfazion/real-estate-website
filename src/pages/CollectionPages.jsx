@@ -1,17 +1,19 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, Scale, Trash2 } from 'lucide-react'
-import properties from '../data/properties.json'
 import { useApp } from '../context/useApp'
 import { PageIntro, PropertyGrid } from '../components/Shared'
 import { formatPrice } from '../utils/format'
+import { useProperties } from '../hooks/useProperties'
 
 export function Favorites() {
+  const properties = useProperties()
   const { favorites } = useApp()
   const items = properties.filter(property => favorites.includes(property.id))
   return <><PageIntro eyebrow="Your personal collection" title="Saved for another look." copy="The homes that caught your eye, all in one place."/><main className="container section collection-page"><div className="collection-heading"><p>{items.length} {items.length === 1 ? 'home' : 'homes'} saved</p><Link className="text-link" to="/properties">Explore more homes <ArrowRight size={16}/></Link></div><PropertyGrid items={items}/></main></>
 }
 
 export function Compare() {
+  const properties = useProperties()
   const { compare, toggleCompare, currency } = useApp()
   const items = properties.filter(property => compare.includes(property.id))
   if (!items.length) return <><PageIntro eyebrow="A clearer perspective" title="Compare your shortlist." copy="Bring up to three homes together and see what makes each one special."/><main className="container section empty-compare"><Scale size={34}/><h2>Your comparison starts here.</h2><p>Add a few homes to compare their details side by side.</p><Link className="button button-dark" to="/properties">Browse properties <ArrowRight size={16}/></Link></main></>

@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { CircleMarker, MapContainer, Popup, TileLayer } from 'react-leaflet'
 import { ArrowRight, Bath, BedDouble, Check, ChevronLeft, ChevronRight, HeartHandshake, MapPin, Maximize, Share2, SlidersHorizontal, X } from 'lucide-react'
-import properties from '../data/properties.json'
 import agents from '../data/agents.json'
 import { useApp } from '../context/useApp'
 import { PageIntro, PropertyGrid, SectionTitle } from '../components/Shared'
@@ -10,10 +9,12 @@ import { formatPrice } from '../utils/format'
 import destinations from '../data/destinations.json'
 import testimonials from '../data/testimonials.json'
 import { api } from '../services/api'
+import { useProperties } from '../hooks/useProperties'
 
 const heroImage = 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=90'
 
 export function Home() {
+  const properties = useProperties()
   const [query, setQuery] = useState('')
   const [testimonial, setTestimonial] = useState(0)
   const navigate = useNavigate()
@@ -59,6 +60,7 @@ function ListingMap({ items }) {
 }
 
 export function Properties() {
+  const properties = useProperties()
   const [params, setParams] = useSearchParams()
   const [loading, setLoading] = useState(true)
   const [view, setView] = useState(params.get('view') || 'grid')
@@ -128,6 +130,7 @@ export function Properties() {
 }
 
 export function PropertyDetail() {
+  const properties = useProperties()
   const { id } = useParams()
   const { favorites, toggleFavorite, compare, toggleCompare, currency, notify } = useApp()
   const property = properties.find(p => p.id === id)

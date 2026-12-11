@@ -1,8 +1,8 @@
-import { appwriteApi } from './appwrite'
+import { platformApi } from './platform'
 
 export const api = {
-  createLead: appwriteApi.createLead,
-  createViewing: appwriteApi.createViewing,
-  createAlert: appwriteApi.createAlert,
-  trackEvent: (name, properties = {}) => appwriteApi.createAnalyticsEvent(name, properties),
+  createLead: platformApi.createLead,
+  createViewing: platformApi.createViewing,
+  createAlert: platformApi.createAlert,
+  trackEvent: platformApi.trackEvent,
 }

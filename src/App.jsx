@@ -5,6 +5,8 @@ import { AppProvider } from './context/AppContext.jsx'
 import { BackToTop, Footer, Header, Toast } from './components/Shared'
 import { SignIn } from './pages/SignIn'
 import { SignUp } from './pages/SignUp'
+import { AdminDashboard } from './pages/AdminDashboard'
+import { ClientDashboard } from './pages/ClientDashboard'
 const Home = lazy(() => import('./pages/PropertyPages').then(module => ({ default: module.Home })))
 const Properties = lazy(() => import('./pages/PropertyPages').then(module => ({ default: module.Properties })))
 const PropertyDetail = lazy(() => import('./pages/PropertyPages').then(module => ({ default: module.PropertyDetail })))
@@ -40,8 +42,13 @@ function Seo() {
   return <Helmet><title>{title} | Meridian Global Estates</title><meta name="description" content="Discover exceptional homes and personal real estate advice across the world's most desirable destinations with Meridian Global Estates."/></Helmet>
 }
 
-function Site() {
-  return <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}><RouteEffects/><Seo/><Header/><Suspense fallback={<div className="route-loading" aria-label="Loading page"/>}><Routes>
+function AppLayout() {
+  const { pathname } = useLocation()
+  const isDashboard = pathname.startsWith('/admin') || pathname.startsWith('/dashboard')
+  return <>
+    <RouteEffects/><Seo/>
+    {!isDashboard && <Header/>}
+    <Suspense fallback={<div className="route-loading" aria-label="Loading page"/>}><Routes>
     <Route path="/" element={<Home/>}/>
     <Route path="/properties" element={<Properties/>}/>
     <Route path="/properties/:id" element={<PropertyDetail/>}/>
@@ -55,8 +62,19 @@ function Site() {
     <Route path="/terms" element={<Terms/>}/>
     <Route path="/sign-in" element={<SignIn/>}/>
     <Route path="/sign-up" element={<SignUp/>}/>
+    <Route path="/dashboard" element={<ClientDashboard/>}/>
+    <Route path="/admin" element={<AdminDashboard/>}/>
+    <Route path="/admin/login" element={<AdminDashboard/>}/>
     <Route path="*" element={<NotFound/>}/>
-  </Routes></Suspense><Footer/><BackToTop/><Toast/></BrowserRouter>
+    </Routes></Suspense>
+    {!isDashboard && <Footer/>}
+    {!isDashboard && <BackToTop/>}
+    <Toast/>
+  </>
+}
+
+function Site() {
+  return <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}><AppLayout/></BrowserRouter>
 }
 
 export default function App() {

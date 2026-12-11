@@ -1,8 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Account } from 'appwrite'
 import { AppContext } from './appContext'
-import { client } from '../lib/appwrite.ts'
-import { appwriteApi } from '../services/appwrite'
+import { platformApi } from '../services/platform'
 
 const read = (key, fallback) => {
   try { return JSON.parse(localStorage.getItem(key)) ?? fallback } catch { return fallback }
@@ -32,13 +30,9 @@ export function AppProvider({ children }) {
   }, [language])
   useEffect(() => {
     let active = true
-    const account = new Account(client)
-    account.get()
+    platformApi.auth.me()
       .then((sessionUser) => {
         if (active) setUser(sessionUser)
-      })
-      .catch(() => {
-        if (active) setUser(null)
       })
       .finally(() => {
         if (active) setAuthLoading(false)
@@ -47,7 +41,7 @@ export function AppProvider({ children }) {
   }, [])
   useEffect(() => {
     if (authLoading || !user) return
-    appwriteApi.saveFavorites(user.$id, favorites)
+    platformApi.favorites.save(user.id, favorites)
       .catch(() => setToast('Unable to sync saved homes'))
   }, [authLoading, user, favorites])
   useEffect(() => {
@@ -72,14 +66,29 @@ export function AppProvider({ children }) {
       })
     },
     setCurrency, setLanguage, setTheme,
+    login: async (credentials) => {
+      const sessionUser = await platformApi.auth.login(credentials)
+      setUser(sessionUser)
+      const saved = await platformApi.favorites.get(sessionUser.id)
+      setFavorites(saved)
+      return sessionUser
+    },
+    register: async (details) => {
+      const sessionUser = await platformApi.auth.register(details)
+      setUser(sessionUser)
+      setFavorites([])
+      return sessionUser
+    },
+    updateProfile: async (changes) => {
+      if (!user) throw new Error('Sign in to update your profile.')
+      const sessionUser = await platformApi.auth.updateProfile(user.id, changes)
+      setUser(sessionUser)
+      return sessionUser
+    },
     signOut: async () => {
-      try {
-        await new Account(client).deleteSession({ sessionId: 'current' })
-        setUser(null)
-        setToast('Signed out')
-      } catch {
-        setToast('Unable to sign out')
-      }
+      await platformApi.auth.logout()
+      setUser(null)
+      setToast('Signed out')
     },
   }), [favorites, compare, currency, language, theme, toast, user, authLoading])
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>
