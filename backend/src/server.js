@@ -200,7 +200,10 @@ app.post('/api/v1/auth/register', async (req, res) => {
         data: { full_name: String(name).trim() },
       })
       if (!result.access_token || !result.user) {
-        return res.status(202).json({ message: 'Account created. Verify your email before signing in.' })
+        return res.status(202).json({
+          requiresEmailConfirmation: true,
+          message: 'Account created. Verify your email address using the link we sent before signing in.',
+        })
       }
       return res.status(201).json({
         token: result.access_token,

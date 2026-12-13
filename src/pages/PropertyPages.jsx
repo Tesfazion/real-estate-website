@@ -124,7 +124,7 @@ export function Properties() {
       </div>
       <div className="results-row"><span><strong>{filtered.length}</strong> homes to explore</span><div className="listing-controls"><select aria-label="Sort properties" value={filters.sort} onChange={e=>update('sort',e.target.value)}><option value="recommended">Recommended</option><option value="newest">Newest</option><option value="price-low">Price low to high</option><option value="price-high">Price high to low</option><option value="size">Largest size</option></select><button className={view==='grid'?'active':''} onClick={()=>setView('grid')} aria-label="Grid view">Grid</button><button className={view==='list'?'active':''} onClick={()=>setView('list')} aria-label="List view">List</button></div></div>
       {mapOpen && <ListingMap items={filtered}/>}
-      {loading ? <div className="property-grid skeleton-grid">{[1,2,3,4,5,6].map(x=><div className="property-skeleton" key={x}/>)}</div> : <div className={view==='list'?'property-grid property-list-view':'property-grid'}><PropertyGrid items={visible}/></div>}
+      {loading ? <div className="property-grid skeleton-grid">{[1,2,3,4,5,6].map(x=><div className="property-skeleton" key={x}/>)}</div> : <PropertyGrid items={visible} className={view==='list'?'property-list-view':''}/>}
       {filtered.length>0 && <div className="pagination">{Array.from({length:totalPages},(_,i)=><button key={i} onClick={()=>{setPage(i+1);window.scrollTo({top:0,behavior:'smooth'})}} className={page===i+1?'active':''}>{i+1}</button>)}</div>}
     </main>
   </>

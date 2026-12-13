@@ -42,7 +42,15 @@ async function apiFetch(path, options = {}, allowRefresh = true) {
   const token = localStorage.getItem(API_TOKEN_KEY)
   const headers = { 'Content-Type': 'application/json', ...(options.headers || {}) }
   if (token) headers.Authorization = `Bearer ${token}`
-  const response = await fetch(`${API_URL}${path}`, { ...options, headers })
+  let response
+  try {
+    response = await fetch(`${API_URL}${path}`, { ...options, headers })
+  } catch (error) {
+    if (error instanceof TypeError) {
+      throw new Error('Could not connect to the Meridian API. Make sure the backend is running and VITE_API_URL points to it.')
+    }
+    throw error
+  }
   if (response.status === 401 && allowRefresh && await refreshApiSession()) {
     return apiFetch(path, options, false)
   }
@@ -126,7 +134,7 @@ const seedStore = () => ({
       email: 'admin@meridianestates.com',
       passwordHash: null,
       role: 'admin',
-      phone: '+44 (0)20 7946 0123',
+      phone: '+251983708869',
       createdAt: '2026-01-01T09:00:00.000Z',
     },
     {
@@ -255,8 +263,9 @@ export const platformApi = {
           method: 'POST',
           body: JSON.stringify({ name, email, password }),
         })
+        if (result.requiresEmailConfirmation) return result
         if (!result.token || !result.user) {
-          throw new Error(result.message || 'Account created. Verify your email before signing in.')
+          throw new Error(result.message || 'The account service did not return a sign-in session.')
         }
         localStorage.setItem(API_TOKEN_KEY, result.token)
         if (result.refreshToken) localStorage.setItem(API_REFRESH_TOKEN_KEY, result.refreshToken)

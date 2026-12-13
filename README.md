@@ -30,6 +30,8 @@ Set `VITE_USE_API=true` to route authentication, leads, viewings, alerts, favori
 
 Supabase Auth can be enabled in the backend with `SUPABASE_AUTH_MODE=supabase`; see [backend/README.md](backend/README.md) for required server-side variables and admin configuration. Supabase secret keys and database passwords must never be exposed as `VITE_*` variables.
 
+When `VITE_USE_API=true`, run the backend as well as the frontend; account forms will report if the API cannot be reached. In Supabase mode, projects that require email confirmation must have the user confirm their address before the first sign-in.
+
 ## Demo accounts
 
 - Administrator: `admin@meridianestates.com` / `Meridian2026!`

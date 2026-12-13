@@ -78,6 +78,7 @@ export function AppProvider({ children }) {
     },
     register: async (details) => {
       const sessionUser = await platformApi.auth.register(details)
+      if (sessionUser.requiresEmailConfirmation) return sessionUser
       setUser(sessionUser)
       setFavorites([])
       return sessionUser

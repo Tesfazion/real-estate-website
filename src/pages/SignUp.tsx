@@ -8,6 +8,7 @@ export function SignUp() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
+  const [notice, setNotice] = useState('')
   const [submitting, setSubmitting] = useState(false)
   const [showPassword, setShowPassword] = useState(false)
   const { register } = useApp()
@@ -15,10 +16,12 @@ export function SignUp() {
   async function handleSubmit(e: SubmitEvent<HTMLFormElement>) {
     e.preventDefault()
     setError('')
+    setNotice('')
     setSubmitting(true)
     try {
-      await register({ name, email, password })
-      window.location.href = '/dashboard'
+      const result = await register({ name, email, password })
+      if (result.requiresEmailConfirmation) setNotice(result.message)
+      else window.location.href = '/dashboard'
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Sign up failed')
     } finally {
@@ -35,6 +38,7 @@ export function SignUp() {
     >
       <form className="auth-form" onSubmit={handleSubmit}>
         {error ? <p className="auth-error" role="alert">{error}</p> : null}
+        {notice ? <p className="auth-success" role="status">{notice} <a href="/sign-in">Sign in after confirming your email.</a></p> : null}
         <label>
           Full name
           <input

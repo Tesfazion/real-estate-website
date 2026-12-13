@@ -2,31 +2,37 @@
   {
     "title": "Buying a home",
     "icon": "KeyRound",
-    "description": "Expert representation, thoughtful shortlists and seamless support from first viewing to keys."
+    "description": "Expert representation, thoughtful shortlists and seamless support from first viewing to keys.",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=720&h=430&q=75"
   },
   {
     "title": "Selling with confidence",
     "icon": "TrendingUp",
-    "description": "A tailored marketing strategy, international reach and guidance through every negotiation."
+    "description": "A tailored marketing strategy, international reach and guidance through every negotiation.",
+    "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=720&h=430&q=75"
   },
   {
     "title": "Property management",
     "icon": "Building2",
-    "description": "Discreet, dependable care for your property, residents and investment."
+    "description": "Discreet, dependable care for your property, residents and investment.",
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=720&h=430&q=75"
   },
   {
     "title": "Global relocation",
     "icon": "Globe2",
-    "description": "Local insight and a trusted network to make your move feel effortless."
+    "description": "Local insight and a trusted network to make your move feel effortless.",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=720&h=430&q=75"
   },
   {
     "title": "Investment advisory",
     "icon": "ChartNoAxesCombined",
-    "description": "Clear market intelligence and strategic guidance for your next opportunity."
+    "description": "Clear market intelligence and strategic guidance for your next opportunity.",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=720&h=430&q=75"
   },
   {
     "title": "Private client services",
     "icon": "Gem",
-    "description": "A dedicated advisor and considered access to exceptional off-market homes."
+    "description": "A dedicated advisor and considered access to exceptional off-market homes.",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=720&h=430&q=75"
   }
 ]

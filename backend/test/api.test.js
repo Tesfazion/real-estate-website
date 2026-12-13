@@ -363,6 +363,7 @@ describe('Meridian API', () => {
         password: 'pending-long-password',
       })
       expect(response.status).toBe(202)
+      expect(response.body.requiresEmailConfirmation).toBe(true)
       expect(response.body.message).toMatch(/verify your email/i)
     } finally {
       vi.unstubAllGlobals()
