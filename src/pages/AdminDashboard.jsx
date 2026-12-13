@@ -39,8 +39,8 @@ const statusOptions = {
 
 function AdminLogin() {
   const { login } = useApp()
-  const [email, setEmail] = useState('admin@meridianestates.com')
-  const [password, setPassword] = useState('Meridian2026!')
+  const [email, setEmail] = useState(import.meta.env?.VITE_USE_API === 'true' ? '' : 'admin@meridianestates.com')
+  const [password, setPassword] = useState(import.meta.env?.VITE_USE_API === 'true' ? '' : 'Meridian2026!')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
 
@@ -326,11 +326,11 @@ export function AdminDashboard() {
   return <main className="admin-dashboard">
     <aside className={menuOpen ? 'dashboard-sidebar open' : 'dashboard-sidebar'}>
       <div className="dashboard-brand"><span>M</span><div><strong>MERIDIAN</strong><small>OPERATIONS</small></div></div>
-      <nav>{tabs.map(([id, label, Icon]) => <button key={id} className={tab === id ? 'active' : ''} onClick={() => { setTab(id); setMenuOpen(false) }}><Icon/><span>{label}</span></button>)}</nav>
+      <nav id="admin-sidebar-navigation">{tabs.map(([id, label, Icon]) => <button key={id} className={tab === id ? 'active' : ''} onClick={() => { setTab(id); setMenuOpen(false) }}><Icon/><span>{label}</span></button>)}</nav>
       <div className="dashboard-sidebar-user"><CircleUserRound/><div><strong>{user.name}</strong><small>Administrator</small></div><button onClick={signOut} aria-label="Sign out"><LogOut/></button></div>
     </aside>
     <section className="dashboard-main">
-      <header className="dashboard-topbar"><button className="dashboard-menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle dashboard menu">{menuOpen ? <X/> : <Menu/>}</button><div><span>{activeTab?.[1]}</span><small>Meridian Global Estates</small></div><button className="dashboard-profile"><CircleUserRound/><span>{user.name}</span><ChevronDown/></button></header>
+      <header className="dashboard-topbar"><button className="dashboard-menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle dashboard menu" aria-expanded={menuOpen} aria-controls="admin-sidebar-navigation">{menuOpen ? <X/> : <Menu/>}</button><div><span>{activeTab?.[1]}</span><small>Meridian Global Estates</small></div><button className="dashboard-profile"><CircleUserRound/><span>{user.name}</span><ChevronDown/></button></header>
       <div className="dashboard-content">
         {loading ? <div className="dashboard-loading">Loading workspace...</div> : <>
           {tab === 'overview' && <Overview data={data}/>}

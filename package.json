@@ -9,6 +9,11 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test:data": "node --test test/data-integrity.test.js",
+    "test": "npm run test:data",
+    "test:backend": "npm --prefix backend test",
+    "test:all": "npm run test:data && npm run test:backend",
+    "generate:sitemap": "node scripts/generate-sitemap.mjs",
+    "backup:store": "node scripts/backup-store.mjs",
     "appwrite:setup": "node scripts/provision-appwrite.js"
   },
   "dependencies": {

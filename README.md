@@ -26,6 +26,10 @@ npm run dev
 
 Set `VITE_API_URL` in a root `.env` file if the API does not run at `http://127.0.0.1:4000`. See [backend/README.md](backend/README.md) for API routes and production constraints.
 
+Set `VITE_USE_API=true` to route authentication, leads, viewings, alerts, favorites, analytics, and property reads through the Express API. Leave it `false` for the durable browser demo.
+
+Supabase Auth can be enabled in the backend with `SUPABASE_AUTH_MODE=supabase`; see [backend/README.md](backend/README.md) for required server-side variables and admin configuration. Supabase secret keys and database passwords must never be exposed as `VITE_*` variables.
+
 ## Demo accounts
 
 - Administrator: `admin@meridianestates.com` / `Meridian2026!`

@@ -1,4 +1,4 @@
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, rename, rm, unlink, writeFile } from 'node:fs/promises'
 import { randomUUID } from 'node:crypto'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -29,7 +29,29 @@ export async function writeStore(store) {
   await mkdir(path.dirname(dataFile), { recursive: true })
   const temporary = `${dataFile}.${randomUUID()}.tmp`
   await writeFile(temporary, JSON.stringify(store, null, 2), { mode: 0o600 })
-  await rename(temporary, dataFile)
+  try {
+    await rename(temporary, dataFile)
+  } catch (error) {
+    if (!['EPERM', 'EEXIST', 'EACCES'].includes(error.code)) {
+      await rm(temporary, { force: true })
+      throw error
+    }
+
+    const backup = `${dataFile}.${randomUUID()}.bak`
+    try {
+      await rename(dataFile, backup)
+      try {
+        await rename(temporary, dataFile)
+      } catch (replacementError) {
+        await rename(backup, dataFile)
+        throw replacementError
+      }
+      await unlink(backup)
+    } catch (replacementError) {
+      await rm(temporary, { force: true })
+      throw replacementError
+    }
+  }
 }
 
 export function updateStore(update) {

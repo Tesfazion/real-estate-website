@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Scale, Trash2 } from 'lucide-react'
 import { useApp } from '../context/useApp'
@@ -27,9 +28,51 @@ export function NotFound() {
 }
 
 export function Privacy() {
-  return <><PageIntro eyebrow="Legal" title="Privacy, handled carefully." copy="How this concept project treats information and browser preferences."/><main className="container section legal-page"><h2>Information we store</h2><p>Concept preferences such as currency, language, theme, favorites and comparison selections remain in local storage. Public inquiry and viewing submissions are sent to the separate Meridian API for demonstration purposes.</p><h2>Consent</h2><p>Contact and alert submissions require explicit consent. Users should review local privacy and retention policies before connecting a production CRM or database.</p></main></>
+  const { user, exportData, deleteAccount, notify } = useApp()
+  const [busy, setBusy] = useState(false)
+
+  async function exportAccountData() {
+    if (!user) {
+      notify('Sign in to export account data.')
+      return
+    }
+    setBusy(true)
+    try {
+      const data = await exportData()
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+      const url = URL.createObjectURL(blob)
+      const link = document.createElement('a')
+      link.href = url
+      link.download = `meridian-data-${user.id}.json`
+      link.click()
+      URL.revokeObjectURL(url)
+      notify('Your Meridian data export is ready.')
+    } catch (error) {
+      notify(error instanceof Error ? error.message : 'Unable to export your account data.')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  async function removeAccountData() {
+    if (!user) {
+      notify('Sign in to delete account data.')
+      return
+    }
+    if (!window.confirm('Delete your Meridian account and saved data? This cannot be undone.')) return
+    setBusy(true)
+    try {
+      await deleteAccount()
+    } catch (error) {
+      notify(error instanceof Error ? error.message : 'Unable to delete your account data.')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  return <><PageIntro eyebrow="Legal" title="Privacy, handled carefully." copy="How this concept project treats information and browser preferences."/><main className="container section legal-page"><h2>Information we store</h2><p>Concept preferences such as currency, language, theme, favorites and comparison selections remain in local storage. Public inquiry and viewing submissions are sent to the separate Meridian API for demonstration purposes.</p><h2>Consent</h2><p>Contact and alert submissions require explicit consent. Users should review local privacy and retention policies before connecting a production CRM or database.</p><h2>Your privacy choices</h2>{user ? <div className="privacy-actions"><button className="button button-outline" onClick={exportAccountData} disabled={busy}>Export account data</button><button className="button button-dark" onClick={removeAccountData} disabled={busy}>Delete account data</button></div> : <p><Link className="text-link" to="/sign-in">Sign in</Link> to export or delete your account data.</p>}</main></>
 }
 
 export function Terms() {
-  return <><PageIntro eyebrow="Legal" title="Terms for the Meridian concept." copy="Front-end concept with mock data and estimated prices."/><main className="container section legal-page"><h2>Concept use</h2><p>Listings, agents, addresses, testimonials and market figures are fictional demonstration content and must not be used for a transaction.</p><h2>Price and availability</h2><p>Currency conversions and mortgage estimates are indicative only. Verify live price, fees, availability, taxes and legal obligations before publication or purchase.</p></main></>
+  return <><PageIntro eyebrow="Legal" title="Terms for the Meridian concept." copy="Front-end concept with mock data and estimated prices."/><main className="container section legal-page"><h2>Concept use</h2><p>Listings, agents, addresses, testimonials and market figures are fictional demonstration content and must not be used for a transaction. This site is not an offer to sell or lease a property.</p><h2>Price and availability</h2><p>Currency conversions and mortgage estimates are indicative only. Verify live price, fees, availability, taxes and legal obligations before publication or purchase.</p><h2>Production verification</h2><p>Do not publish this concept to the public as a regulated real-estate service until inventory, ownership, advisor credentials, licenses, and transaction workflows have been verified.</p></main></>
 }

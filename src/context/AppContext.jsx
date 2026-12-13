@@ -54,8 +54,11 @@ export function AppProvider({ children }) {
     favorites, compare, currency, language, theme, toast, user, authLoading,
     notify: setToast,
     toggleFavorite: (id) => {
-      setFavorites((items) => items.includes(id) ? items.filter((item) => item !== id) : [...items, id])
-      setToast(favorites.includes(id) ? 'Removed from saved homes' : 'Added to saved homes')
+      setFavorites((items) => {
+        const removing = items.includes(id)
+        setToast(removing ? 'Removed from saved homes' : 'Added to saved homes')
+        return removing ? items.filter((item) => item !== id) : [...items, id]
+      })
     },
     toggleCompare: (id) => {
       setCompare((items) => {
@@ -89,6 +92,21 @@ export function AppProvider({ children }) {
       await platformApi.auth.logout()
       setUser(null)
       setToast('Signed out')
+    },
+    exportData: async () => {
+      if (!user) throw new Error('Sign in to export your data.')
+      return platformApi.auth.exportData(user.id)
+    },
+    deleteAccount: async () => {
+      if (!user) throw new Error('Sign in to delete your account.')
+      await platformApi.auth.deleteAccount(user.id)
+      setUser(null)
+      setFavorites([])
+      setToast('Your account data was deleted')
+    },
+    changePassword: async (currentPassword, newPassword) => {
+      await platformApi.auth.changePassword(currentPassword, newPassword)
+      setToast('Password changed')
     },
   }), [favorites, compare, currency, language, theme, toast, user, authLoading])
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>

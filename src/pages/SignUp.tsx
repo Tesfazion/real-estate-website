@@ -43,6 +43,8 @@ export function SignUp() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             autoComplete="name"
+            minLength={2}
+            required
           />
         </label>
         <label>
@@ -65,7 +67,7 @@ export function SignUp() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               autoComplete="new-password"
-              minLength={8}
+              minLength={10}
               required
             />
             <button

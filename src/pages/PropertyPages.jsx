@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Helmet } from 'react-helmet-async'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { CircleMarker, MapContainer, Popup, TileLayer } from 'react-leaflet'
 import { ArrowRight, Bath, BedDouble, Check, ChevronLeft, ChevronRight, HeartHandshake, MapPin, Maximize, Share2, SlidersHorizontal, X } from 'lucide-react'
@@ -162,7 +163,33 @@ export function PropertyDetail() {
   const monthlyPayment = monthlyRate
     ? principal * (monthlyRate * Math.pow(1 + monthlyRate, payments)) / (Math.pow(1 + monthlyRate, payments) - 1)
     : principal / payments
-  return <main className="container detail-page">
+  const title = `${property.title} | Meridian Global Estates`
+  const description = `${property.location.neighborhood}, ${property.location.city}: ${property.bedrooms}-bedroom ${property.type.toLowerCase()} with ${property.area} m². Concept listing; verify details before use.`
+  const canonical = `${window.location.origin}/properties/${encodeURIComponent(property.id)}`
+  const propertySchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Residence',
+    name: property.title,
+    description: property.description,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: property.location.city,
+      addressCountry: property.location.country,
+    },
+    numberOfRooms: property.bedrooms,
+    floorSize: { '@type': 'QuantitativeValue', value: property.area, unitCode: 'MTK' },
+  }
+  return <>
+    <Helmet>
+      <title>{title}</title>
+      <meta name="description" content={description}/>
+      <link rel="canonical" href={canonical}/>
+      <meta property="og:title" content={title}/>
+      <meta property="og:description" content={description}/>
+      <meta property="og:image" content={property.image}/>
+      <script type="application/ld+json">{JSON.stringify(propertySchema)}</script>
+    </Helmet>
+    <main className="container detail-page">
     <div className="breadcrumbs"><Link to="/">Home</Link><ChevronRight size={14}/><Link to="/properties">Properties</Link><ChevronRight size={14}/><span>{property.location.city}</span></div>
     <div className="detail-title"><div><p className="eyebrow">{property.location.neighborhood} · {property.location.city}, {property.location.country}</p><h1>{property.title}</h1><p>{property.type} <span>·</span> {property.status}</p></div><div className="detail-actions"><div className="detail-price">{formatPrice(property.basePriceUsd || property.price,currency)}{property.status === 'For Rent' && <small> / month</small>}</div><button className="icon-action" onClick={async()=>{try{if(navigator.share){await navigator.share({title:property.title,url:window.location.href});notify('Property link shared')}else if(navigator.clipboard){await navigator.clipboard.writeText(window.location.href);notify('Property link copied')}else{window.prompt('Copy this property link',window.location.href)}}catch(error){if(error?.name!== 'AbortError') notify('Unable to share this property link')}}} aria-label="Share property"><Share2 size={17}/></button></div></div>
     <div className="gallery"><button className="gallery-main" onClick={()=>setLightbox(true)} aria-label="Open full-screen gallery"><img src={property.images[image]} alt={`Concept property image for ${property.title}`}/></button><button className="gallery-prev" aria-label="Previous image" onClick={() => setImage((image+property.images.length-1)%property.images.length)}><ChevronLeft/></button><button className="gallery-next" aria-label="Next image" onClick={() => setImage((image+1)%property.images.length)}><ChevronRight/></button><span>{image+1} / {property.images.length}</span></div>
@@ -199,5 +226,6 @@ export function PropertyDetail() {
     <section className="similar-properties"><SectionTitle eyebrow="YOU MAY ALSO CONSIDER" title="Homes of similar character" link="View all properties" to="/properties"/><PropertyGrid items={properties.filter(item=>item.id!==property.id&&item.location.country===property.location.country).slice(0,3)}/></section>
     {lightbox&&<div className="lightbox" role="dialog" aria-modal="true" aria-label="Property image gallery" onClick={()=>setLightbox(false)}><button className="lightbox-close" aria-label="Close gallery" onClick={()=>setLightbox(false)}><X/></button><button className="lightbox-prev" aria-label="Previous image" onClick={(event)=>{event.stopPropagation();setImage((image+property.images.length-1)%property.images.length)}}><ChevronLeft/></button><img src={property.images[image]} alt={`Concept property image for ${property.title}`} onClick={(event)=>event.stopPropagation()}/><button className="lightbox-next" aria-label="Next image" onClick={(event)=>{event.stopPropagation();setImage((image+1)%property.images.length)}}><ChevronRight/></button><span>{image+1} / {property.images.length}</span></div>}
     {floorPlan&&<div className="floor-plan-modal" role="dialog" aria-modal="true" aria-label="Concept floor plan" onClick={()=>setFloorPlan(false)}><div className="floor-plan-dialog" onClick={(event)=>event.stopPropagation()}><button className="floor-plan-close" aria-label="Close floor plan" onClick={()=>setFloorPlan(false)}><X/></button><p className="eyebrow">CONCEPT FLOOR PLAN</p><h2>Residence layout</h2><svg viewBox="0 0 700 430" role="img" aria-label={`Illustrative floor plan for ${property.title}`}><rect x="20" y="20" width="660" height="390" fill="none" stroke="currentColor" strokeWidth="3"/><rect x="40" y="40" width="300" height="170" fill="none" stroke="currentColor" strokeWidth="2"/><rect x="360" y="40" width="300" height="170" fill="none" stroke="currentColor" strokeWidth="2"/><rect x="40" y="230" width="210" height="160" fill="none" stroke="currentColor" strokeWidth="2"/><rect x="270" y="230" width="170" height="160" fill="none" stroke="currentColor" strokeWidth="2"/><rect x="460" y="230" width="200" height="160" fill="none" stroke="currentColor" strokeWidth="2"/><text x="190" y="130" textAnchor="middle">Living & dining</text><text x="510" y="130" textAnchor="middle">Primary suite</text><text x="145" y="315" textAnchor="middle">Kitchen</text><text x="355" y="315" textAnchor="middle">Bedroom</text><text x="560" y="315" textAnchor="middle">Terrace</text></svg><p>This illustrative plan shows room relationships only. Confirm dimensions, boundaries and specifications with the complete listing.</p></div></div>}
-  </main>
+    </main>
+  </>
 }

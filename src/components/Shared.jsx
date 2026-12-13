@@ -18,15 +18,15 @@ export function Header() {
   const labels = navLabels[language] || navLabels.EN
   const links = [['Properties', '/properties'], ['Destinations', '/destinations'], ['Services', '/services'], ['About', '/about'], ['Contact', '/contact']]
   return <header className="site-header">
-    <div className="utility"><span>Independent perspective. Exceptional homes.</span><div className="utility-controls">
+    <div className="utility"><span>Independent perspective. Exceptional homes. <strong>Concept demo</strong></span><div className="utility-controls">
       <label className="sr-only" htmlFor="currency">Currency</label><select id="currency" value={currency} onChange={(e) => setCurrency(e.target.value)}>{['USD','EUR','GBP','AED','ETB'].map(x => <option key={x}>{x}</option>)}</select>
       <label className="sr-only" htmlFor="language">Language</label><select id="language" value={language} onChange={(e) => setLanguage(e.target.value)}>{['EN','AR'].map(x => <option key={x}>{x}</option>)}</select>
       <button className="text-button" onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')} aria-label="Toggle color theme">{theme === 'light' ? 'Light' : 'Dark'}</button>
     </div></div>
     <div className="nav-wrap">
       <Link to="/" className="brand" aria-label="Meridian Global Estates home"><span className="brand-mark">M</span><span>MERIDIAN<small>GLOBAL ESTATES</small></span></Link>
-      <button className="mobile-menu" onClick={() => setOpen(!open)} aria-label="Toggle navigation">{open ? <X/> : <Menu/>}</button>
-      <nav className={open ? 'main-nav open' : 'main-nav'}>{links.map(([name, path], index) => <NavLink key={name} onClick={() => setOpen(false)} to={path}>{labels[index]}</NavLink>)}<Link className="mobile-auth-link" onClick={() => setOpen(false)} to={user ? (user.role === 'admin' ? '/admin' : '/dashboard') : '/sign-in'}>{user ? 'Dashboard' : 'Sign in'}</Link></nav>
+      <button className="mobile-menu" onClick={() => setOpen(!open)} aria-label="Toggle navigation" aria-expanded={open} aria-controls="primary-navigation">{open ? <X/> : <Menu/>}</button>
+      <nav id="primary-navigation" className={open ? 'main-nav open' : 'main-nav'}>{links.map(([name, path], index) => <NavLink key={name} onClick={() => setOpen(false)} to={path}>{labels[index]}</NavLink>)}<Link className="mobile-auth-link" onClick={() => setOpen(false)} to={user ? (user.role === 'admin' ? '/admin' : '/dashboard') : '/sign-in'}>{user ? 'Dashboard' : 'Sign in'}</Link></nav>
       <div className="nav-actions"><Link to="/favorites" className="icon-link" aria-label="Saved properties"><Heart size={18}/><span>{favorites.length}</span></Link><Link to="/compare" className="icon-link" aria-label="Compare properties"><Scale size={18}/><span>{compare.length}</span></Link>{user ? <><Link className="text-button" to={user.role === 'admin' ? '/admin' : '/dashboard'}>Dashboard</Link><button className="text-button" onClick={signOut}>Sign out</button></> : <Link className="text-button" to="/sign-in">Sign in</Link>}<Link className="button button-dark nav-cta" to="/contact">{labels[5]} <ArrowRight size={15}/></Link></div>
     </div>
   </header>
